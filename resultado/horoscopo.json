@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "06/12/2026 17:39",
+  "atualizado_em": "07/12/2026 22:29",
   "signos": {
     "aries": {
       "nome": "Áries",
       "slug": "aries",
       "periodo": "21/03 a 20/04",
-      "previsao": "Dinheiro: com seu faro pra descobrir oportunidades ativado, bom dia pra fuçar as finanças, rever as contas e procurar saídas para os boletos acumulados. Pode ter uma ideia de engordar a conta, só vá com muita sede ao pote!",
+      "previsao": "Trabalho e grana: a manhã favorece negociações, acertos e descobertas que possam mexer com a bufunfa. Já à tarde, planos de estudos e crescimento ganham força. Só não saia tomando decisão ou fechando acordo de supetão, ok?",
       "dezenas": [
-        "96",
-        "26",
-        "39",
+        "21",
         "22",
-        "40"
+        "85",
+        "08",
+        "00"
       ],
       "cor": "Mais sobre o Signo de Aries Elemento: Fogo Amuleto: Olho-de-cabra, sol e pingente de pimenta Pedraria: Granada, pirita e rodonita Essências: Fragrâncias cítricas, florais intensas com especiarias (que contêm canela, pimenta, gengibre)",
       "elemento": "Fogo",
@@ -25,13 +25,13 @@
       "nome": "Touro",
       "slug": "touro",
       "periodo": "21/04 a 20/05",
-      "previsao": "Dinheiro: Mercúrio em Sagitário deixa sua mente ligada, te ajudando a enxergar oportunidades em negócios, acordos e finanças compartilhadas. Bom dia pra rever parcelas, acertar valores e colocar as contas em pratos limpos.",
+      "previsao": "Trabalho: além de contar com uma forte intuição pra lidar com clientes e colegas, pode ter boas sacadas e lábia pra negociar e resolver perrengues. Mais tarde, uma notícia bem boa tende a pintar e dar uma guinada na carreira.",
       "dezenas": [
-        "55",
-        "69",
-        "43",
-        "58",
-        "32"
+        "72",
+        "08",
+        "76",
+        "97",
+        "80"
       ],
       "cor": "Mais sobre o Signo de Touro Elemento: Terra Amuleto: Figa Pedraria: Quartzo rosa, turmalina verde e sodalita Metal: Cobre Essências: Amadeirados, cítricos e frutais suaves com folhas e ervas (que contêm lima, chá verde e erva-doce). clássicos, amadeirados, cítricos e frutais suaves com folhas e ervas (lima, chá verde e erva-doce)",
       "elemento": "Terra",
@@ -45,13 +45,13 @@
       "nome": "Gêmeos",
       "slug": "gemeos",
       "periodo": "21/05 a 20/06",
-      "previsao": "Relacionamentos: tudo indica que não vai faltar assunto com seus queridos hoje. E além de ampliar seus contatos, a troca de ideias promete ser frutífera. Só segure a língua de chicote, pois pode te colocar em presepadas.",
+      "previsao": "Trabalho: segundou com determinação pra zerar o serviço e facilidade pra se entender com todos. Uma ideia, conversa ou parceria promete ser sucesso! Mas atenção no fim do expediente, pois pode pintar mudança de última hora.",
       "dezenas": [
-        "98",
-        "72",
-        "17",
-        "99",
-        "27"
+        "20",
+        "33",
+        "88",
+        "90",
+        "75"
       ],
       "cor": "Mais sobre o Signo de Gêmeos Elemento: Ar Amuleto: Símbolo yin-yang, miniatura de sapato e sininho Pedraria: Citrino, hematita e ágata Metal: Alumínio Essências: Florais suaves com ingredientes marinhos e refrescantes (que contêm lírio, verbena e algas)",
       "elemento": "Ar",
@@ -65,13 +65,13 @@
       "nome": "Câncer",
       "slug": "cancer",
       "periodo": "21/06 a 21/07",
-      "previsao": "Sorte: com a Lua no paraíso astral, momento excelente pra acessar sua força interior e seguir sua intuição! Você pode se dar bem onde e quando menos espera, inclusive ao apostar numa ideia diferente ou até numa fezinha.",
+      "previsao": "Trabalho: os astros te dão força pra deixar tudo redondinho no trampo e vender seu peixe. Suas ideias podem ajudar a destravar um assunto e render elogios da chefia. Mas atenção no fim do dia, pois tem risco de imprevisto.",
       "dezenas": [
-        "46",
-        "68",
-        "48",
-        "02",
-        "80"
+        "58",
+        "28",
+        "32",
+        "29",
+        "26"
       ],
       "cor": "Mais sobre o Signo de Câncer Elemento: Água Amuleto: Pingente de lua, peixe e elefante branco Pedraria: Quartzo verde, ametista, madrepérola Metal: Prata Essências: Frutas suaves, fragrâncias doces com misturas florais (colônias de banho ou de bebê, que contém lavanda e gardênia)",
       "elemento": "Água",
@@ -85,13 +85,13 @@
       "nome": "Leão",
       "slug": "leao",
       "periodo": "22/07 a 22/08",
-      "previsao": "Sorte: Mercúrio entra no paraíso astral cedinho e faz sua estrela brilhar mais do que vitrine de Natal, leovida/leodivo! É hora de soltar a criatividade e fazer uma fezinha, mas sem deixar a empolgação subir à cabeça, ok?",
+      "previsao": "Sorte e grana: esbanjando sorte e inspiração, pode ter ideias danadas de boas e ganhar dindin! Fique de olho em oportunidades ligadas a estudos, viagens e projetos criativos. E mais autocontrole em rolês, jogos e diversões.",
       "dezenas": [
-        "84",
-        "25",
-        "91",
-        "47",
-        "70"
+        "14",
+        "43",
+        "64",
+        "11",
+        "30"
       ],
       "cor": "Mais sobre o Signo de Leão Elemento: Fogo Amuleto: Pingente de sol Pedraria: Cristal, cornalina e coral Metal: Ouro Essências: Com notas florais intensas, fragrâncias frutais marcantes (que contém coquetel de frutas vermelhas)",
       "elemento": "Fogo",
@@ -105,13 +105,13 @@
       "nome": "Virgem",
       "slug": "virgem",
       "periodo": "23/08 a 22/09",
-      "previsao": "Família: só quer um domingo mansinho? Vai ficar querendo! Tudo indica que a casa vai ficar agitada e as fofocas vão ficar em dia, com verdades sendo reveladas, notícias de quem está longe chegando e até babados pipocando.",
+      "previsao": "Trabalho e dindin: bom pra desenrolar dívidas, fechar negócios vantajosos e contar com a ajuda financeira da família. Só cautela com promessa de grana fácil. Dia de rever seus planos, já que a carreira pode sofrer um revés.",
       "dezenas": [
-        "68",
-        "94",
-        "28",
-        "86",
-        "20"
+        "56",
+        "83",
+        "62",
+        "05",
+        "88"
       ],
       "cor": "Mais sobre o Signo de Virgem Elemento: Terra Amuleto: Escapulário Pedraria: Ágata, amazonita e jaspe Metal: Alumínio Essências: Frutais levemente cítricos e florais suaves (que contêm lavanda, jasmim e maçã verde)",
       "elemento": "Terra",
@@ -125,13 +125,13 @@
       "nome": "Libra",
       "slug": "libra",
       "periodo": "23/09 a 22/10",
-      "previsao": "Dinheiro: a Lua na 2ª Casa desperta a vontade de ter maior controle sobre sua vida financeira, e aí pode se agarrar à bufunfa, cortar gastos e buscar maneiras de fazer a conta crescer. Mas, ó, cuidado com as tentações!",
+      "previsao": "Trabalho: sua boa lábia e criatividade estão on e podem abrir portas. Bom dia pra conquistar parcerias, apresentar propostas e até fazer entrevistas. Mas imprevisto tende a virar seus planos de cabeça pra baixo mais tarde.",
       "dezenas": [
-        "26",
-        "70",
-        "07",
-        "64",
-        "88"
+        "59",
+        "69",
+        "37",
+        "01",
+        "61"
       ],
       "cor": "Mais sobre o Signo de Libra Elemento: Ar Amuleto: Pirâmide Pedraria: Turmalina rosa, água-marinha e citrino Metal: Cobre Essências: Colônias suaves e buquê de flores delicadas (que contêm narciso, orquídea e rosas brancas)",
       "elemento": "Ar",
@@ -145,13 +145,13 @@
       "nome": "Escorpião",
       "slug": "escorpiao",
       "periodo": "23/10 a 21/11",
-      "previsao": "Dinheiro: com Mercúrio migrando pra sua Casa da Bufunfa, a mão pode coçar pra gastar e exigir mais pulso firme. Mas o astro também ressalta sua mente criativa e estimula boas sacadas pra descolar uma graninha extra.",
+      "previsao": "Trabalho e dindin: sua mente criativa, coragem, faro pros negócios e poder de iniciativa estão ativados. O resultado? Sucessos profissionais e financeiros! Mas a noite pode trazer uns aperreios, então tenha prudência.",
       "dezenas": [
-        "55",
-        "69",
-        "28",
-        "48",
-        "57"
+        "11",
+        "30",
+        "40",
+        "42",
+        "63"
       ],
       "cor": "Mais sobre o Signo de Escorpião Elemento: Água Amuleto: Pingente de borboleta Pedraria: Ágata de fogo, cristal e turmalina Metal: Bronze Essências: Aromas florais intensos com toque de frutas e fragrâncias marcantes (que contêm patchuli, absinto e sândalo)",
       "elemento": "Água",
@@ -165,13 +165,13 @@
       "nome": "Sagitário",
       "slug": "sagitario",
       "periodo": "22/11 a 21/12",
-      "previsao": "Bem-estar: a cachola tende a ficar a todo vapor, mas sua energia pode não acompanhar tanta agitação. Bora respeitar seu tempo e ritmo, sem deixar de lado o que te faz bem. Hora de cuide do corpo, emoções e espiritualidade.",
+      "previsao": "Trabalho: seu jeito comunicativo, engenhoso e adaptável tende a fazer sucesso no serviço ou se encaixar perfeitamente na vaga que quer, caso esteja em busca de um job. Só cautela com imprevistos e confusões no fim do dia.",
       "dezenas": [
-        "43",
-        "87",
-        "90",
-        "36",
-        "77"
+        "67",
+        "88",
+        "31",
+        "78",
+        "28"
       ],
       "cor": "Mais sobre o Signo de Sagitário Elemento: Fogo Amuleto: Coruja miniatura Pedraria: Topázio, ametista e sodalita Metal: Estanho Essências: Florais intensos, com toque oriental e especiarias exóticas (que contêm baunilha, anis e cravo)",
       "elemento": "Fogo",
@@ -185,13 +185,13 @@
       "nome": "Capricórnio",
       "slug": "capricornio",
       "periodo": "22/12 a 20/01",
-      "previsao": "Amizades: seu signo pode ficar mais fechado que cofre de banco, só dando a combinação pra quem é parça de verdade. Errado não tá! E sabe aquela(e) amiga(o) que topa qualquer parada? Bom dia pra chamar pra sair e papear.",
+      "previsao": "Trabalho e grana: a segundona pode ser braba, com mudanças inesperadas, tarefas extras e a chefia aparecendo com uma urgência bem na hora de ir embora. Já para o bolso, a previsão é que uma ideia inovadora dê ganhos.",
       "dezenas": [
-        "05",
-        "75",
-        "90",
-        "08",
-        "99"
+        "32",
+        "41",
+        "67",
+        "28",
+        "34"
       ],
       "cor": "Mais sobre o Signo de Capricórnio Elemento: Terra Amuleto: Pomba miniatura Pedraria: Ônix, hematita e quartzo fumê Metal: Chumbo Essências: Com toque suave de frutas, madeira e ervas (que contêm cedro, sândalo e notas verdes)",
       "elemento": "Terra",
@@ -205,13 +205,13 @@
       "nome": "Aquário",
       "slug": "aquario",
       "periodo": "21/01 a 19/02",
-      "previsao": "Amizades: tudo indica que vai ser um tal de trocar ideia, dar boas risadas, combinar rolês e fazer planos com os amigos que só vendo! É um bom momento pra conhecer gente e expandir seu círculo social.",
+      "previsao": "Trabalho: segundou com contatos, troca de ideias e trabalho em equipe favorecidos! Aproveite pra pedir uma opinião, mostrar serviço e dar sugestões criativas, mas sem bancar a sabichona/o sabichão ou sair dando fechos, viu?",
       "dezenas": [
-        "03",
-        "74",
-        "85",
-        "71",
-        "83"
+        "95",
+        "51",
+        "08",
+        "00",
+        "16"
       ],
       "cor": "Mais sobre o Signo de Aquário Elemento: Ar Amuleto: Gato minatura Pedraria: Turmalina azul, cristal de quartzo e sodalita Metal: Níquel Essências: Fragrâncias florais refrescantes e com misturas curiosas (que contêm jasmim com groselha, chocolate com pimenta, tutti frutti com menta)",
       "elemento": "Ar",
@@ -225,13 +225,13 @@
       "nome": "Peixes",
       "slug": "peixes",
       "periodo": "20/02 a 20/03",
-      "previsao": "Planos e objetivos: quer mudar de rumo ou até de profissão, viajar ou estudar? A energia é favorável pra pensar grande e começar a se mexer! Então bora traçar seus planos e conversar com quem pode dar uma mãozinha.",
+      "previsao": "Trabalho: você tende a mostrar que tem talento de sobra e dar um banho de criatividade. Apresentações, entrevistas e conversas importantes favorecidas. Mas olha lá como responde e lida com os outros, pois pode não dar bode.",
       "dezenas": [
-        "44",
-        "74",
-        "24",
-        "38",
-        "56"
+        "77",
+        "67",
+        "40",
+        "51",
+        "90"
       ],
       "cor": "Mais sobre o Signo de Peixes Elemento: Água Amuleto: Crucifixo Pedraria: Ametista, água-marinha e quartzo verde Metal: Platina Essências: Frutais e florais levemente adocicados com toque de frescor (que contêm madressilva, capim-limão e flor de maçã)",
       "elemento": "Água",
