@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "25/12/2026 16:14",
+  "atualizado_em": "26/12/2026 15:31",
   "signos": {
     "aries": {
       "nome": "Áries",
       "slug": "aries",
       "periodo": "21/03 a 20/04",
-      "previsao": "Família: a Lua em Câncer deixa seu coração molinho, molinho, e aí tudo indica que vai querer juntar a parentada e ficar recordando histórias que todo mundo já conhece de cor. Pode até rolar um draminha, mas boas memórias também.",
+      "previsao": "Sorte: a Lua na Casa da Sorte e em trígono com Saturno logo de manhã reforça sua confiança e te ajuda a escolher melhor onde arriscar. Jogos, sorteios e diversões favorecidos. Tá pensando numa fezinha? Só vai, bebê! Bemestar: os astros mostram que cuidar do interior também faz parte, e atividades prazerosas tendem a colocar seus pensamentos e emoções nos trilhos. Mas o humor pode mudar à tarde, então respire e pegue leve com você.",
       "dezenas": [
-        "35",
-        "39",
-        "81",
-        "21",
-        "16"
+        "42",
+        "07",
+        "20",
+        "02",
+        "35"
       ],
       "cor": "Mais sobre o Signo de Aries Elemento: Fogo Amuleto: Olho-de-cabra, sol e pingente de pimenta Pedraria: Granada, pirita e rodonita Essências: Fragrâncias cítricas, florais intensas com especiarias (que contêm canela, pimenta, gengibre)",
       "elemento": "Fogo",
@@ -25,13 +25,13 @@
       "nome": "Touro",
       "slug": "touro",
       "periodo": "21/04 a 20/05",
-      "previsao": "Família: prepare o bucho e o coração, porque a noite de Natal promete delícias, barulheira e alegrias. Além de favorecerem a união e te ajudarem a deixar mágoas antigas no passado, os astros podem trazer uma novidade animada.",
+      "previsao": "Família: a Lua em Leão movimenta a vida doméstica e favorece momentos de união, mas também realça seu lado dominador e teimoso. O trígono com Saturno te ajuda a segurar a onda e lidar com tudo sem perder as estribeiras. Bemestar: tirar um tempo só pra você de manhã promete recarregar suas energias pra encarar o dia. E pode precisar desse ânimo à tarde, já que qualquer coisinha pode te tirar do sério. Seu emocional pede atenção hoje.",
       "dezenas": [
-        "64",
-        "48",
-        "11",
-        "44",
-        "00"
+        "83",
+        "07",
+        "65",
+        "69",
+        "53"
       ],
       "cor": "Mais sobre o Signo de Touro Elemento: Terra Amuleto: Figa Pedraria: Quartzo rosa, turmalina verde e sodalita Metal: Cobre Essências: Amadeirados, cítricos e frutais suaves com folhas e ervas (que contêm lima, chá verde e erva-doce). clássicos, amadeirados, cítricos e frutais suaves com folhas e ervas (lima, chá verde e erva-doce)",
       "elemento": "Terra",
@@ -45,13 +45,13 @@
       "nome": "Gêmeos",
       "slug": "gemeos",
       "periodo": "21/05 a 20/06",
-      "previsao": "Dinheiro: redobre a atenção com a bufunfa, porque gastos com presente, ceia e lembrancinha podem fazer um estrago na conta. A partir da tarde, sua mente tende a ficar mais responsável, te levando a controlar melhor as contas.",
+      "previsao": "Dinheiro: seu regente tá em Capricórnio e ativa seu lado mais sério, responsável e perspicaz pra lidar com as finanças. Só que a quadratura com Netuno traz ilusões. Se tem vantagem demais, desconfie, pois pode ser cilada! Amizades: sabadou com os astros favorecendo papos bons e encontros. Mas, à tarde, a conversa pode começar animada e terminar em confusão. Tende a ser um dia pra passar a turma por uma peneira, e não é de futebol, não!",
       "dezenas": [
-        "08",
-        "73",
-        "23",
-        "24",
-        "48"
+        "16",
+        "46",
+        "71",
+        "76",
+        "66"
       ],
       "cor": "Mais sobre o Signo de Gêmeos Elemento: Ar Amuleto: Símbolo yin-yang, miniatura de sapato e sininho Pedraria: Citrino, hematita e ágata Metal: Alumínio Essências: Florais suaves com ingredientes marinhos e refrescantes (que contêm lírio, verbena e algas)",
       "elemento": "Ar",
@@ -65,13 +65,13 @@
       "nome": "Câncer",
       "slug": "cancer",
       "periodo": "21/06 a 21/07",
-      "previsao": "Dinheiro: com a Lua entrando na Casa da Fortuna no início da noite e fazendo aspectos positivos, tudo indica que vai ter uma ótima ideia pra melhorar os ganhos. Pode até enxergar um jeito inusitado de escapar dos apertos.",
+      "previsao": "Dinheiro: sabadou com seus esforços dando bons resultados e a carteira ganhando um belo de reforço. Axé! Só que tem alerta: a Lua em Leão aumenta a vontade de melhorar de vida, mas também de se mimar. Cautela, hein! Relacionamentos: com um jeito mais prático e menos dramático, tende a deixar tudo às claras e acertar os ponteiros com gente próxima. Só mais atenção à tarde, pois expectativas diferentes podem causar malentendidos.",
       "dezenas": [
-        "28",
-        "74",
+        "85",
+        "50",
         "96",
-        "59",
-        "12"
+        "00",
+        "73"
       ],
       "cor": "Mais sobre o Signo de Câncer Elemento: Água Amuleto: Pingente de lua, peixe e elefante branco Pedraria: Quartzo verde, ametista, madrepérola Metal: Prata Essências: Frutas suaves, fragrâncias doces com misturas florais (colônias de banho ou de bebê, que contém lavanda e gardênia)",
       "elemento": "Água",
@@ -85,13 +85,13 @@
       "nome": "Leão",
       "slug": "leao",
       "periodo": "22/07 a 22/08",
-      "previsao": "Saúde e bem-estar: uma molezinha pode tomar conta, mas os astros indicam mesmo menos agitação e mais descanso, cuidado e foco na saúde. Afinal, a noite traz agitos. Saidinha e momentos descontraídos tendem a elevar seu astral.",
+      "previsao": "Planos: vontade de conquistar o mundo não deve faltar, e os astros dão aquela força pra você tirar projetos da gaveta, investir nos estudos ou planejar uma viagem. Pode dar bom! Só cuidado pra não viajar na maionese, beleza? Saúde e bem-estar: tende a pegar firme nos bons hábitos e organizar direitinho os cuidados com a saúde. Passeio pela manhã promete renovar as energias. Mas atenção à tarde: com a cabeça avoada, pode acabar se atrapalhando.",
       "dezenas": [
-        "43",
-        "50",
-        "02",
+        "07",
         "81",
-        "76"
+        "95",
+        "76",
+        "65"
       ],
       "cor": "Mais sobre o Signo de Leão Elemento: Fogo Amuleto: Pingente de sol Pedraria: Cristal, cornalina e coral Metal: Ouro Essências: Com notas florais intensas, fragrâncias frutais marcantes (que contém coquetel de frutas vermelhas)",
       "elemento": "Fogo",
@@ -105,13 +105,13 @@
       "nome": "Virgem",
       "slug": "virgem",
       "periodo": "23/08 a 22/09",
-      "previsao": "Sorte e dindin: sua intuição afiada pode te ajudar a perceber bons negócios e até uma oportunidade que ninguém mais viu. Já sua sorte tende a dar as caras a partir da tarde, com Mercúrio dando uma força pra sua fezinha.",
+      "previsao": "Dinheiro: dia pra desenrolar dívidas, fazer empréstimo e lidar com grana compartilhada. Tende a resolver a situação logo cedo. Mas olho vivo: negócio que parece uma belezura pode esconder um tremendo abacaxi. Deus me free! Bem-estar: tende a sabadar numa vibe tranquila e favorável, jogando as preocupações pra escanteio e fortalecendo o emocional. Depois, pode ficar meio borocoxô, mas o dia tá pedindo mesmo pra pisar no freio e sossegar.",
       "dezenas": [
-        "65",
-        "91",
-        "43",
-        "17",
-        "18"
+        "73",
+        "02",
+        "95",
+        "75",
+        "35"
       ],
       "cor": "Mais sobre o Signo de Virgem Elemento: Terra Amuleto: Escapulário Pedraria: Ágata, amazonita e jaspe Metal: Alumínio Essências: Frutais levemente cítricos e florais suaves (que contêm lavanda, jasmim e maçã verde)",
       "elemento": "Terra",
@@ -125,13 +125,13 @@
       "nome": "Libra",
       "slug": "libra",
       "periodo": "23/09 a 22/10",
-      "previsao": "Família: além de entrar de cabeça nas tradições do dia, pode se preocupar em dar mais atenção aos parentes. Com um jeito de conversar mais claro e objetivo, tende a debater assuntos importantes e até resolver questões antigas.",
+      "previsao": "Família: Mercúrio em Capricórnio favorece conversas importantes sobre a casa e decisões que envolvam a família, além de lembranças do passado. Só que a quadratura com Netuno pode trazer desentendimento e aquele auê todo. Amizades: encontro ou rolezinho logo cedo promete dar bom, muito bom! Tudo indica que vai fortalecer os laços com quem realmente merece lugar cativo na sua vida. Sociável, também tende a fazer novas amizades fácil, fácil.",
       "dezenas": [
-        "19",
-        "59",
-        "42",
-        "25",
-        "38"
+        "17",
+        "37",
+        "20",
+        "48",
+        "47"
       ],
       "cor": "Mais sobre o Signo de Libra Elemento: Ar Amuleto: Pirâmide Pedraria: Turmalina rosa, água-marinha e citrino Metal: Cobre Essências: Colônias suaves e buquê de flores delicadas (que contêm narciso, orquídea e rosas brancas)",
       "elemento": "Ar",
@@ -145,13 +145,13 @@
       "nome": "Escorpião",
       "slug": "escorpiao",
       "periodo": "23/10 a 21/11",
-      "previsao": "Saúde e bem-estar: passeio ou viagem pode ser ótimo pra descarregar as energias chatinhas que andou acumulando. Pesquisas na internet tendem a render dicas úteis de autocuidado. À noite, os astros prometem boa recuperação.",
+      "previsao": "Relacionamentos: tende a mostrar uma baita paciência pra conversar, ouvir as pessoas e até fazer as pazes. Mas essa calma tem limite e pode ser testada à tarde, então bora explicar tintim por tintim pra não rolar desencontros. Saúde: tudo indica que vai sabadar no maior pique pra cuidar melhor de você e conseguir os resultados que deseja. Mas anote tudo certinho, pois distrações, enganos e esquecimentos podem causar um furdunço na sua rotina.",
       "dezenas": [
-        "95",
-        "29",
-        "89",
-        "26",
-        "87"
+        "68",
+        "24",
+        "88",
+        "66",
+        "40"
       ],
       "cor": "Mais sobre o Signo de Escorpião Elemento: Água Amuleto: Pingente de borboleta Pedraria: Ágata de fogo, cristal e turmalina Metal: Bronze Essências: Aromas florais intensos com toque de frutas e fragrâncias marcantes (que contêm patchuli, absinto e sândalo)",
       "elemento": "Água",
@@ -165,13 +165,13 @@
       "nome": "Sagitário",
       "slug": "sagitario",
       "periodo": "22/11 a 21/12",
-      "previsao": "Sorte e dinheiro: enquanto a Lua favorece acordos e negociações, Mercúrio te ajuda a pensar em maneiras de não deixar dindin escapar e poupar. Sua sorte pode sorrir pra você hoje, e uma bolada promete alegrar sua noite!",
+      "previsao": "Dinheiro: Mercúrio na Casa 2 te incentiva a fazer as contas, pechinchar e economizar. Mas a quadratura com Netuno pode tirar seu pé do chão e te levar a fazer lambança. Bora passar longe das promoções e ofertas imperdíveis, ok? Sorte: pode começar o dia com uma grata surpresa, inclusive relacionada a um rolê, diversão ou viagem. A sorte cola em você e favorece uma fezinha, mas os astros pedem pra não se empolgar e sair apostando a torto e a direito.",
       "dezenas": [
-        "39",
         "99",
-        "94",
-        "79",
-        "17"
+        "55",
+        "23",
+        "03",
+        "29"
       ],
       "cor": "Mais sobre o Signo de Sagitário Elemento: Fogo Amuleto: Coruja miniatura Pedraria: Topázio, ametista e sodalita Metal: Estanho Essências: Florais intensos, com toque oriental e especiarias exóticas (que contêm baunilha, anis e cravo)",
       "elemento": "Fogo",
@@ -185,13 +185,13 @@
       "nome": "Capricórnio",
       "slug": "capricornio",
       "periodo": "22/12 a 20/01",
-      "previsao": "Dinheiro: as finanças prometem ficar mais movimentadas à noite, mas tende a entrar mais dindin do que sair. Além de pintar ideias pra reforçar o orçamento e aliviar os gastos, pode receber pix de presente de um familiar.",
+      "previsao": "Dinheiro: tem valor pra receber ou negociação parada? As coisas tendem a desenrolar melhor e começar a dar certo logo pela manhã. Pode pintar boa notícia. Só não deixe o entusiasmo subir à cabeça e sair ostentando por aí, ok? Família: os astros trazem vibrações positivas cedinho, te ajudando a encarar questões delicadas com maturidade, achar soluções e colocar a casa em ordem. Mas uma resposta atravessada ou situação confusa pode acabar em fuzuê.",
       "dezenas": [
-        "11",
-        "72",
-        "27",
-        "38",
-        "18"
+        "86",
+        "61",
+        "95",
+        "67",
+        "59"
       ],
       "cor": "Mais sobre o Signo de Capricórnio Elemento: Terra Amuleto: Pomba miniatura Pedraria: Ônix, hematita e quartzo fumê Metal: Chumbo Essências: Com toque suave de frutas, madeira e ervas (que contêm cedro, sândalo e notas verdes)",
       "elemento": "Terra",
@@ -205,13 +205,13 @@
       "nome": "Aquário",
       "slug": "aquario",
       "periodo": "21/01 a 19/02",
-      "previsao": "Relacionamentos: seu lado sociável e entusiasmado promete bombar à noite, e você pode virar o centro das atenções. Boas chances de acertar com alguém. Uma situação divertida tende a rolar de repente e alegrar todo mundo.",
+      "previsao": "Relacionamentos: seu lado expansivo tende a ficar em evidência e aumentar a sua popularidade hoje. Pode resolver diferenças com uma boa conversa e fortalece os laços de manhã, mas tem risco de alfinetada e treta à tarde. Bemestar: momentos de solidão e paz podem ser melhor pra relaxar do que muito chá de camomila. Mas pensamentos confusos e preocupações sem pé nem cabeça tendem a encher a cabeça à tarde. Hora de sossegar a mente, bebê.",
       "dezenas": [
-        "67",
+        "88",
+        "08",
         "43",
-        "28",
-        "78",
-        "11"
+        "07",
+        "68"
       ],
       "cor": "Mais sobre o Signo de Aquário Elemento: Ar Amuleto: Gato minatura Pedraria: Turmalina azul, cristal de quartzo e sodalita Metal: Níquel Essências: Fragrâncias florais refrescantes e com misturas curiosas (que contêm jasmim com groselha, chocolate com pimenta, tutti frutti com menta)",
       "elemento": "Ar",
@@ -225,13 +225,13 @@
       "nome": "Peixes",
       "slug": "peixes",
       "periodo": "20/02 a 20/03",
-      "previsao": "Sorte e dinheiro: a Lua transita pelo paraíso astral até o início da noite e ativa sua sorte, beneficiando jogos, sorteios, bingo e até uma fezinha. Mais tarde, siga seus instintos, pois podem te levar a ganhos fenomenais.",
+      "previsao": "Dinheiro: sabadou com os astros melhorando seu saldo bancário. Axé! Mas alertam: se a oferta tá bonita demais, desconfie do embrulho. E bora botar rédea curta nos gastos, pois a grana pode ficar curta de tanto bancar seus mimos. Saúde: a Lua em Leão espanta a preguiça e traz muita disposição pra você se cuidar melhor. E o trígono com Saturno dá aquela força pra pegar firme nos bons hábitos, criar disciplina e até largar umas manias que não fazem bem.",
       "dezenas": [
-        "64",
-        "00",
-        "22",
-        "99",
-        "67"
+        "32",
+        "18",
+        "72",
+        "02",
+        "79"
       ],
       "cor": "Mais sobre o Signo de Peixes Elemento: Água Amuleto: Crucifixo Pedraria: Ametista, água-marinha e quartzo verde Metal: Platina Essências: Frutais e florais levemente adocicados com toque de frescor (que contêm madressilva, capim-limão e flor de maçã)",
       "elemento": "Água",
